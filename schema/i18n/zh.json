@@ -1,0 +1,8 @@
+{
+  "plugin.subreg-dns.name": "Subreg",
+  "plugin.subreg-dns.description": "通过 Subreg 完成 ACME DNS-01 验证。",
+  "plugin.subreg-dns.access.token": "令牌",
+  "plugin.subreg-dns.access.login": "登录名",
+  "plugin.subreg-dns.access.password": "密码",
+  "plugin.subreg-dns.config.httpTimeout": "HTTP 超时"
+}

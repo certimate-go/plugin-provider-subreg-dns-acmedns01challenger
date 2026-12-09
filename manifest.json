@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "subreg-dns",
+  "access_provider_type": "subreg-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "subreg-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.subreg-dns.name",
+  "description": "ACME DNS-01 via Subreg."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "subreg-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.subreg-dns.access.token",
+        "secret": true
+      },
+      {
+        "name": "login",
+        "valueType": "text",
+        "labelKey": "plugin.subreg-dns.access.login"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.subreg-dns.access.password",
+        "secret": true
+      }
+    ]
+  }
+}

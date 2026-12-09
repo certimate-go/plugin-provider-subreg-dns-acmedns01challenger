@@ -1,0 +1,8 @@
+{
+  "plugin.subreg-dns.name": "Subreg",
+  "plugin.subreg-dns.description": "ACME DNS-01 via Subreg.",
+  "plugin.subreg-dns.access.token": "Token (recommended)",
+  "plugin.subreg-dns.access.login": "Login (mutuality exclusive with token)",
+  "plugin.subreg-dns.access.password": "Password (mutuality exclusive with token)",
+  "plugin.subreg-dns.config.httpTimeout": "API request timeout in seconds"
+}

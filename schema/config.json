@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "subreg-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.subreg-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
